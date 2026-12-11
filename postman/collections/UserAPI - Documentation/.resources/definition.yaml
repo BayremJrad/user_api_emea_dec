@@ -1,0 +1,48 @@
+$kind: collection
+description: |-
+  # UserAPI
+
+  The **UserAPI** provides a simple and secure interface for managing user accounts. It supports user registration, authentication, and full CRUD operations on user profiles.
+
+  ## Base URL
+
+  All endpoints are relative to the base URL configured via the `{{baseUrl}}` collection variable.
+
+  ```
+  {{baseUrl}}/v1/users
+  ```
+
+  ## Authentication
+
+  Some endpoints require a valid session or token obtained from the **Login** endpoint. Pass the token in the `Authorization` header where required.
+
+  ## Endpoints Overview
+
+  | Method | Endpoint | Description |
+  |--------|----------|-------------|
+  | POST | `/v1/users/register` | Register a new user account |
+  | POST | `/v1/users/login` | Authenticate and log in a user |
+  | GET | `/v1/users/:id` | Retrieve a user by ID |
+  | PUT | `/v1/users/:id` | Update a user's details |
+  | DELETE | `/v1/users/:id` | Delete a user by ID |
+
+  ## Request & Response Format
+
+  All requests and responses use **JSON**. Include the following headers in your requests:
+
+  - `Content-Type: application/json`
+  - `Accept: application/json`
+
+  ## Error Handling
+
+  The API returns standard HTTP status codes. Error responses include a descriptive message body to help diagnose issues.
+variables:
+  baseUrl: /
+auth:
+  - id: 9817374a-8989-4036-9343-eb0a62c523d6
+    type: apikey
+    name: apikey auth
+    credentials:
+      key: X-API-Key
+      value: "{{apiKey}}"
+      in: header

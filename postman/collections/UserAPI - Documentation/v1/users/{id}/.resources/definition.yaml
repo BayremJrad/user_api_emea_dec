@@ -1,0 +1,3 @@
+$kind: collection
+description: Contains endpoints that operate on a specific user, identified by their unique `id` path parameter. Supports retrieving, updating, and deleting a user record.
+order: 3000

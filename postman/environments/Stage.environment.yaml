@@ -1,0 +1,12 @@
+name: Stage
+values:
+  - key: baseUrl
+    value: 'https://customer-education.postmanlabs.com'
+  - key: apiKey
+    secret: true
+    source:
+      provider: postman
+      postman:
+        type: cloud
+        secretId: 06b7d55c-752a-44e9-ac60-4c44300c86e9
+        vaultId: 90e3551d-bd54-4227-829e-27842bae7e45

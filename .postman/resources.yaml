@@ -1,0 +1,14 @@
+workspace:
+  id: 2a642bdb-5366-4b1f-9fe7-ad19b19770ec
+localResources:
+  specs:
+    - ../contract/index.yaml
+cloudResources:
+  collections:
+    ../postman/collections/UserAPI - Integration Test Suite: 53785387-681ed6a6-7aa7-47f7-9545-0d65d0f70924
+    ../postman/collections/UserAPI - Documentation: 53785387-5f5570b3-163d-4bab-96ed-b37003472381
+  environments:
+    ../postman/environments/Local.environment.yaml: 53785387-974e1c59-2f56-4942-b794-697e1e1a24e9
+    ../postman/environments/Stage.environment.yaml: 53785387-24c9e25b-0568-4993-ac9d-d39125d06bfb
+  specs:
+    ../contract/index.yaml: 29848597-c802-4a8c-8858-ebf700ecaf1a

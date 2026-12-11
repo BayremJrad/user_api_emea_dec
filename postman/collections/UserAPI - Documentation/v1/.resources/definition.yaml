@@ -1,0 +1,3 @@
+$kind: collection
+description: Contains all endpoints for **version 1** of the UserAPI. All routes under this folder are prefixed with `/v1`.
+order: 1000

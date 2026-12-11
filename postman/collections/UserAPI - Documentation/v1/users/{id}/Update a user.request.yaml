@@ -1,0 +1,43 @@
+$kind: http-request
+description: |-
+  Updates the profile information of an existing user identified by their ID.
+
+  **Method:** `PUT`
+  **Endpoint:** `/v1/users/:id`
+
+  ### Path Parameters
+
+  | Parameter | Type | Required | Description |
+  |-----------|------|----------|-------------|
+  | `id` | string | Yes | The unique identifier of the user to update |
+
+  ### Request Body
+
+  | Field | Type | Required | Description |
+  |-------|------|----------|-------------|
+  | `username` | string | No | The new username to assign |
+  | `password` | string | No | The new password to set |
+
+  ### Responses
+
+  | Status | Description |
+  |--------|-------------|
+  | `200 OK` | User updated successfully. Returns the updated user object. |
+  | `500 Internal Server Error` | An unexpected error occurred. |
+url: "{{baseUrl}}/v1/users/:id"
+method: PUT
+headers:
+  Content-Type: application/json
+  Accept: application/json
+pathVariables:
+  id: "321"
+body:
+  type: json
+  content: |-
+    {
+      "username": "string",
+      "password": "string"
+    }
+settings: {}
+examples: ./.resources/Update a user.resources/examples
+order: 2000

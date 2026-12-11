@@ -1,0 +1,3 @@
+$kind: collection
+description: Contains the endpoint for authenticating existing users. A successful login returns a session token that can be used for subsequent authenticated requests.
+order: 2000

@@ -1,0 +1,3 @@
+$kind: collection
+description: Groups all user-related operations including registration, authentication, and profile management. All routes are prefixed with `/v1/users`.
+order: 1000

@@ -1,0 +1,28 @@
+$kind: http-request
+description: |-
+  Permanently removes a user account from the system by their unique ID.
+
+  **Method:** `DELETE`
+  **Endpoint:** `/v1/users/:id`
+
+  ### Path Parameters
+
+  | Parameter | Type | Required | Description |
+  |-----------|------|----------|-------------|
+  | `id` | string | Yes | The unique identifier of the user to delete |
+
+  ### Responses
+
+  | Status | Description |
+  |--------|-------------|
+  | `200 OK` | User deleted successfully. |
+  | `500 Internal Server Error` | An unexpected error occurred. |
+url: "{{baseUrl}}/v1/users/:id"
+method: DELETE
+headers:
+  Accept: application/json
+pathVariables:
+  id: "321"
+settings: {}
+examples: ./.resources/Delete a user.resources/examples
+order: 3000

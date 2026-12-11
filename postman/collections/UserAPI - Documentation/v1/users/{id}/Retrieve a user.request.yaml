@@ -1,0 +1,29 @@
+$kind: http-request
+description: |-
+  Fetches the profile details of a specific user by their unique ID.
+
+  **Method:** `GET`
+  **Endpoint:** `/v1/users/:id`
+
+  ### Path Parameters
+
+  | Parameter | Type | Required | Description |
+  |-----------|------|----------|-------------|
+  | `id` | string | Yes | The unique identifier of the user |
+
+  ### Responses
+
+  | Status | Description |
+  |--------|-------------|
+  | `200 OK` | Successful operation. Returns the user object. |
+  | `404 Not Found` | No user found with the given ID. |
+  | `500 Internal Server Error` | An unexpected error occurred. |
+url: "{{baseUrl}}/v1/users/:id"
+method: GET
+headers:
+  Accept: application/json
+pathVariables:
+  id: "321"
+settings: {}
+examples: ./.resources/Retrieve a user.resources/examples
+order: 1000
